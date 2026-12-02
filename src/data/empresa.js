@@ -19,6 +19,10 @@ export const empresa = {
     {
       titulo: "Excelência Técnica",
       descricao: "Qualidade técnica em softwares de segurança para tornar a proteção intransponível contra ameaças."
+    },
+    {
+      titulo: "Privacidade Absoluta",
+      descricao: "Compromisso inegociável com a confidencialidade e a soberania dos dados através de criptografia de ponta."
     }
   ],
   publicoAlvo:
@@ -55,6 +59,13 @@ export const empresa = {
       foto: "/images/antony.jpg",
       alt: "Foto de Antony Starr",
       descricao: "Garante o suporte técnico e o sucesso dos clientes para manter a proteção digital contínua."
+    },
+    {
+      nome: "Jensen Ackles",
+      cargo: "Diretor de Produto (CPO - Chief Product Officer)",
+      foto: "/images/jensen.jpg",
+      alt: "Foto de Jensen Ackles",
+      descricao: "Lidera a estratégia, o desenvolvimento e a evolução das soluções de segurança e criptografia."
     }
   ]
 };
