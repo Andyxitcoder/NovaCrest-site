@@ -1,49 +1,23 @@
-<html lang="pt-BR">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>Nossa Equipe | NOVACREST</title>
-	</head>
-	<body>
-		<header>
-			<strong>NOVACREST</strong>
-			<nav>
-				<ul>
-					<li><a href="/">Início</a></li>
-					<li><a href="/sobre">Sobre</a></li>
-					<li><a href="/equipe">Equipe</a></li>
-					<li><a href="/contato">Contato</a></li>
-				</ul>
-			</nav>
-		</header>
+---
+import LayoutBase from '../layouts/LayoutBase.astro';
+import { empresa } from '../data/empresa.js';
+---
 
-		<main>
-			<section>
-				<h1>Nossa Equipe Técnica</h1>
-				<p>Conheça os profissionais que transformam dados complexos em soluções de segurança e criptografia para as empresas.</p>
-				<ul>
-					<li>
-						<h2>André Oliveira dos Santos</h2>
-						<strong>Chief Executive Officer (CEO) / Gestor Comercial &amp; Estratégia</strong>
-						<p>Lidera a estratégia comercial e os negócios da NOVACREST, traduzindo pequenas ideias em grandes resultados.</p>
-					</li>
-					<li>
-						<h2>Karl Heinz Urban</h2>
-						<strong>Chief Technology Officer (CTO) / Engenheiro de Criptografia &amp; Software</strong>
-						<p>Responsável pela arquitetura técnica, engenharia de software e soluções de criptografia inovadoras.</p>
-					</li>
-					<li>
-						<h2>Antony Starr</h2>
-						<strong>Responsável de Suporte Técnico &amp; Sucesso do Cliente (Customer Success &amp; IT Support)</strong>
-						<p>Garante o suporte técnico e o sucesso dos clientes para manter a proteção digital contínua.</p>
-					</li>
-				</ul>
-			</section>
-		</main>
-
-		<footer>
-			<p>&copy; 2026 NOVACREST. Todos os direitos reservados.</p>
-		</footer>
-	</body>
-</html>
+<LayoutBase 
+	titulo="Nossa Equipe" 
+	descricao={`Conheça os profissionais por trás da ${empresa.nome}.`}
+>
+	<section>
+		<h1>Nossa Equipe Técnica</h1>
+		<p>Conheça os profissionais que transformam requisitos de negócio em soluções de software seguras e escaláveis</p>
+		<ul>
+			{empresa.equipe.map((membro) => (
+				<li>
+					<h2>{membro.nome}</h2>
+					<strong>{membro.cargo}</strong>
+					<p>{membro.descricao}</p>
+				</li>
+			))}
+		</ul>
+	</section>
+</LayoutBase>
