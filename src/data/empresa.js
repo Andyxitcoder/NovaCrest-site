@@ -44,7 +44,7 @@ export const empresa = {
       cargo: "Chief Executive Officer (CEO) / Gestor Comercial & Estratégia",
       foto: "/images/andre.jpg",
       alt: "Foto de André Oliveira dos Santos",
-      descricao: "Lidera a estratégia comercial e os negócios da NOVACREST, traduzindo pequenas ideias em grandes resultados."
+      descricao: "Lidera a estratégia comercial e os negócios da NOVACREST."
     },
     {
       nome: "Karl Heinz Urban",
