@@ -16,7 +16,7 @@ import { empresa } from '../data/empresa.js';
 			</div>
 
 			<div class="grid-contato">
-				<Cartao>
+				<Cartao class="cartao-fachada">
 					<h2>Fachada da Sede</h2>
 					<img 
 						src="/images/fachada.jpg" 
@@ -26,21 +26,23 @@ import { empresa } from '../data/empresa.js';
 					/>
 				</Cartao>
 
-				<Cartao>
-					<h2>Nossa Sede</h2>
-					<address>
-						{empresa.contato.endereco.logradouro}, {empresa.contato.endereco.complemento}<br/>
-						{empresa.contato.endereco.bairro}<br/>
-						{empresa.contato.endereco.cidadeEstado}<br/>
-						CEP: {empresa.contato.endereco.cep}
-					</address>
-				</Cartao>
+				<div class="linha-inferior">
+					<Cartao>
+						<h2>Nossa Sede</h2>
+						<address>
+							{empresa.contato.endereco.logradouro}, {empresa.contato.endereco.complemento}<br/>
+							{empresa.contato.endereco.bairro}<br/>
+							{empresa.contato.endereco.cidadeEstado}<br/>
+							CEP: {empresa.contato.endereco.cep}
+						</address>
+					</Cartao>
 
-				<Cartao>
-					<h2>Canais Digitais</h2>
-					<p><strong>E-mail:</strong> <a href={`mailto:${empresa.contato.email}`}>{empresa.contato.email}</a></p>
-					<p><strong>Telefone:</strong> {empresa.contato.telefone}</p>
-				</Cartao>
+					<Cartao>
+						<h2>Canais Digitais</h2>
+						<p><strong>E-mail:</strong> <a href={`mailto:${empresa.contato.email}`}>{empresa.contato.email}</a></p>
+						<p><strong>Telefone:</strong> {empresa.contato.telefone}</p>
+					</Cartao>
+				</div>
 			</div>
 		</div>
 	</section>
@@ -57,6 +59,12 @@ import { empresa } from '../data/empresa.js';
 	}
 
 	.grid-contato {
+		display: flex;
+		flex-direction: column;
+		gap: 2rem;
+	}
+
+	.linha-inferior {
 		display: grid;
 		grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
 		gap: 2rem;
@@ -70,7 +78,8 @@ import { empresa } from '../data/empresa.js';
 
 	.imagem-fachada {
 		width: 100%;
-		height: 220px;
+		aspect-ratio: 3 / 1;
+		max-height: 420px;
 		object-fit: cover;
 		border-radius: 8px;
 		display: block;
