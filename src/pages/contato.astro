@@ -17,6 +17,16 @@ import { empresa } from '../data/empresa.js';
 
 			<div class="grid-contato">
 				<Cartao>
+					<h2>Fachada da Sede</h2>
+					<img 
+						src="/images/fachada.jpg" 
+						alt={`Fachada da sede da ${empresa.nome}`} 
+						class="imagem-fachada"
+						loading="lazy"
+					/>
+				</Cartao>
+
+				<Cartao>
 					<h2>Nossa Sede</h2>
 					<address>
 						{empresa.contato.endereco.logradouro}, {empresa.contato.endereco.complemento}<br/>
@@ -56,6 +66,14 @@ import { empresa } from '../data/empresa.js';
 		font-size: 1.5rem;
 		margin-bottom: 1rem;
 		color: var(--cor-secundaria);
+	}
+
+	.imagem-fachada {
+		width: 100%;
+		height: 220px;
+		object-fit: cover;
+		border-radius: 8px;
+		display: block;
 	}
 
 	address {
