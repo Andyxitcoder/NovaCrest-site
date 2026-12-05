@@ -70,12 +70,6 @@ h1, h2, h3, .fonte-marca {
   margin-bottom: 1rem;
 }
 
-.titulo-destaque {
-  background: var(--degrade-marca);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
 p {
   margin-bottom: 1rem;
 }
