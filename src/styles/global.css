@@ -1,7 +1,7 @@
 /* src/styles/global.css */
 :root {
   /* Paleta de Cores - NOVACREST (Marinho Escuro, Âmbar/Ouro Metálico e Ciano) */
-  --cor-primaria: #090e1a; /* Azul marinho profundo */
+  --cor-primaria: #00d4ff; /* Azul marinho profundo */
   --cor-secundaria: #d99b26; /* Âmbar / ouro metálico (links, botões e destaques principais) */
   --cor-destaque: #00d4ff; /* Ciano (detalhes e acentos técnicos) */
   --cor-fundo: #0d1322; /* Fundo principal escuro */
@@ -10,7 +10,12 @@
   --cor-texto-secundario: #94a3b8; /* Texto secundário / legendas */
   --cor-texto-invertido: #090e1a; /* Texto sobre fundos claros/âmbar */
   --cor-texto-invertido-suave: #cbd5e1;
-  --cor-borda: #1e293b; /* Bordas sutis em tema escuro */
+  --cor-borda: #00d4ff; /* Bordas sutis em tema escuro */
+
+  /* Tipografia */
+  --fonte-titulo: 'Cinzel', Georgia, serif;
+  --fonte-corpo: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    Oxygen, Ubuntu, Cantarell, sans-serif;
 
   /* Variável para o Hero */
   --cor-hero-fim: #111c36;
@@ -43,8 +48,7 @@
 }
 
 body {
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
-    Oxygen, Ubuntu, Cantarell, sans-serif;
+  font-family: var(--fonte-corpo);
   background-color: var(--cor-fundo);
   color: var(--cor-texto);
   line-height: 1.6;
@@ -57,7 +61,10 @@ main {
   flex: 1;
 }
 
-h1, h2, h3 {
+h1, h2, h3, .fonte-marca {
+  font-family: var(--fonte-titulo);
+  font-weight: 700;
+  letter-spacing: 0.04em;
   color: #f8fafc;
   line-height: 1.2;
   margin-bottom: 1rem;
@@ -80,7 +87,7 @@ a {
 }
 
 a:hover {
-  color: var(--cor-secundaria);
+  color: var(--cor-texto);
   text-decoration: underline;
 }
 
@@ -101,7 +108,7 @@ a:hover {
 
 .btn {
   display: inline-block;
-  background: var(--degrade-marca);
+  background: var(--cor-secundaria);
   color: var(--cor-texto-invertido);
   padding: 0.75rem 1.5rem;
   border-radius: var(--borda-raio);
