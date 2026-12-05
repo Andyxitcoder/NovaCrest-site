@@ -28,7 +28,7 @@ export const empresa = {
   publicoAlvo:
     "Empresas no geral. Criptografia descomplicada para qualquer negócio. Seja uma PME a proteger os dados dos seus clientes ou uma multinacional a blindar a sua rede, a Novacrest entrega a chave para a segurança absoluta.",
   contato: {
-    email: "Novacrest@contato.empresa.br",
+    email: "novacrest@contato.empresa.br",
     telefone: "+91 85 98929-9594",
     endereco: {
       logradouro: "Rua Belterra 291",
